@@ -1,0 +1,192 @@
+{
+  "generatedAt": "2026-11-23T12:25:14.083Z",
+  "featureChanges": [
+    {
+      "featureKey": "agent_mode",
+      "featureName": "Agent mode",
+      "changeType": "evidence_changed",
+      "previousValue": "https://docs.github.com/en/copilot/reference/metrics-data:Public Preview:9|https://docs.github.com/en/copilot/reference/metrics-data:GA:9|https://docs.github.com/en/copilot/concepts/agent-capabilities/about-agents/about-third-party-coding-agents:Public Preview:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/about-agents/agent-apps:Public Preview:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/about-automation-rationale-and-approvals:Public Preview:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review:Public Preview:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review:GA:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/computer-use:Public Preview:6",
+      "currentValue": "https://docs.github.com/en/copilot/reference/metrics-data:Public Preview:9|https://docs.github.com/en/copilot/reference/metrics-data:GA:9|https://docs.github.com/en/copilot/concepts/agent-capabilities/about-agents/about-third-party-coding-agents:Public Preview:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/about-agents/agent-apps:Public Preview:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/about-automation-rationale-and-approvals:Public Preview:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/browser-use:Public Preview:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review:Public Preview:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review:GA:6"
+    },
+    {
+      "featureKey": "chat",
+      "featureName": "Chat",
+      "changeType": "evidence_changed",
+      "previousValue": "https://docs.github.com/en/copilot/reference/metrics-data:Public Preview:9|https://docs.github.com/en/copilot/reference/metrics-data:GA:9|https://docs.github.com/en/copilot/concepts/agent-capabilities/about-agents/about-third-party-coding-agents:Public Preview:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/about-agents/agent-apps:Public Preview:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/about-automation-rationale-and-approvals:Public Preview:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review:Public Preview:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review:GA:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/computer-use:Public Preview:6",
+      "currentValue": "https://docs.github.com/en/copilot/reference/metrics-data:Public Preview:9|https://docs.github.com/en/copilot/reference/metrics-data:GA:9|https://docs.github.com/en/copilot/concepts/agent-capabilities/about-agents/about-third-party-coding-agents:Public Preview:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/about-agents/agent-apps:Public Preview:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/about-automation-rationale-and-approvals:Public Preview:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/browser-use:Public Preview:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review:Public Preview:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review:GA:6"
+    },
+    {
+      "featureKey": "code_completion",
+      "featureName": "Code completion",
+      "changeType": "evidence_changed",
+      "previousValue": "https://docs.github.com/en/copilot/reference/metrics-data:Public Preview:9|https://docs.github.com/en/copilot/reference/metrics-data:GA:9|https://docs.github.com/en/copilot/concepts/agent-capabilities/about-agents/about-third-party-coding-agents:Public Preview:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/about-agents/agent-apps:Public Preview:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/about-automation-rationale-and-approvals:Public Preview:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review:Public Preview:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review:GA:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/computer-use:Public Preview:6",
+      "currentValue": "https://docs.github.com/en/copilot/reference/metrics-data:Public Preview:9|https://docs.github.com/en/copilot/reference/metrics-data:GA:9|https://docs.github.com/en/copilot/concepts/agent-capabilities/about-agents/about-third-party-coding-agents:Public Preview:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/about-agents/agent-apps:Public Preview:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/about-automation-rationale-and-approvals:Public Preview:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/browser-use:Public Preview:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review:Public Preview:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review:GA:6"
+    },
+    {
+      "featureKey": "copilot_code_review",
+      "featureName": "Copilot code review",
+      "changeType": "evidence_changed",
+      "previousValue": "https://docs.github.com/en/copilot/concepts/agent-capabilities/about-agents/about-third-party-coding-agents:Public Preview:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/about-agents/agent-apps:Public Preview:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/about-automation-rationale-and-approvals:Public Preview:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review:Public Preview:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review:GA:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/computer-use:Public Preview:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/dynamic-workflows:Public Preview:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/image-generation:Public Preview:6",
+      "currentValue": "https://docs.github.com/en/copilot/concepts/agent-capabilities/about-agents/about-third-party-coding-agents:Public Preview:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/about-agents/agent-apps:Public Preview:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/about-automation-rationale-and-approvals:Public Preview:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/browser-use:Public Preview:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review:Public Preview:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review:GA:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/computer-use:Public Preview:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/dynamic-workflows:Public Preview:6"
+    },
+    {
+      "featureKey": "prompt_files",
+      "featureName": "Prompt files",
+      "changeType": "evidence_changed",
+      "previousValue": "https://docs.github.com/en/copilot/concepts/agent-capabilities/about-agents/about-third-party-coding-agents:Public Preview:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/about-agents/agent-apps:Public Preview:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/about-automation-rationale-and-approvals:Public Preview:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review:Public Preview:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review:GA:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/computer-use:Public Preview:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/dynamic-workflows:Public Preview:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/image-generation:Public Preview:6",
+      "currentValue": "https://docs.github.com/en/copilot/concepts/agent-capabilities/about-agents/about-third-party-coding-agents:Public Preview:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/about-agents/agent-apps:Public Preview:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/about-automation-rationale-and-approvals:Public Preview:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/browser-use:Public Preview:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review:Public Preview:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review:GA:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/computer-use:Public Preview:6|https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/dynamic-workflows:Public Preview:6"
+    }
+  ],
+  "pageChanges": [
+    {
+      "url": "https://docs.github.com/en/copilot",
+      "changeType": "page_changed",
+      "category": "other",
+      "title": "GitHub Copilot documentation - GitHub Docs"
+    },
+    {
+      "url": "https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/browser-use",
+      "changeType": "page_added",
+      "category": "feature_detail",
+      "title": "About browser use in GitHub Copilot - GitHub Docs"
+    },
+    {
+      "url": "https://docs.github.com/en/copilot/concepts/enterprise/mcp-management",
+      "changeType": "page_changed",
+      "category": "feature_detail",
+      "title": "MCP server usage in your company - GitHub Docs"
+    },
+    {
+      "url": "https://docs.github.com/en/copilot/concepts/models/copilot-fusion",
+      "changeType": "page_changed",
+      "category": "feature_detail",
+      "title": "About GitHub Copilot Fusion - GitHub Docs"
+    },
+    {
+      "url": "https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-enterprise/use-managed-settings/manage-plugin-marketplaces-and-plugins",
+      "changeType": "page_changed",
+      "category": "howto",
+      "title": "Managing plugin marketplaces and plugins with enterprise-managed settings - GitHub Docs"
+    },
+    {
+      "url": "https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-enterprise/use-managed-settings/override-settings-for-teams",
+      "changeType": "page_changed",
+      "category": "howto",
+      "title": "Overriding enterprise-managed settings for enterprise teams - GitHub Docs"
+    },
+    {
+      "url": "https://docs.github.com/en/copilot/how-tos/administer-copilot/view-repository-insights",
+      "changeType": "page_added",
+      "category": "howto",
+      "title": "Viewing repository insights - GitHub Docs"
+    },
+    {
+      "url": "https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/authenticate-copilot-cli",
+      "changeType": "page_changed",
+      "category": "howto",
+      "title": "Authenticating GitHub Copilot CLI - GitHub Docs"
+    },
+    {
+      "url": "https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/browser-use",
+      "changeType": "page_added",
+      "category": "howto",
+      "title": "Using GitHub Copilot CLI to interact with your browser - GitHub Docs"
+    },
+    {
+      "url": "https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/use-copilot-agents/browser-use",
+      "changeType": "page_added",
+      "category": "howto",
+      "title": "Using GitHub Copilot in your IDE to interact with your browser - GitHub Docs"
+    },
+    {
+      "url": "https://docs.github.com/en/copilot/how-tos/github-copilot-app",
+      "changeType": "page_changed",
+      "category": "howto",
+      "title": "GitHub Copilot app - GitHub Docs"
+    },
+    {
+      "url": "https://docs.github.com/en/copilot/how-tos/github-copilot-app/browser-use",
+      "changeType": "page_added",
+      "category": "howto",
+      "title": "Using the GitHub Copilot app to interact with your browser - GitHub Docs"
+    },
+    {
+      "url": "https://docs.github.com/en/copilot/how-tos/github-copilot-app/manage-azure-devops-work",
+      "changeType": "page_added",
+      "category": "howto",
+      "title": "Managing Azure DevOps work with the GitHub Copilot app - GitHub Docs"
+    },
+    {
+      "url": "https://docs.github.com/en/copilot/how-tos/github-copilot-app/view-and-fix-security-alerts",
+      "changeType": "page_changed",
+      "category": "howto",
+      "title": "Viewing and fixing security alerts in the GitHub Copilot app - GitHub Docs"
+    },
+    {
+      "url": "https://docs.github.com/en/copilot/reference/ai-models/supported-models",
+      "changeType": "page_changed",
+      "category": "reference",
+      "title": "Supported AI models in GitHub Copilot - GitHub Docs"
+    },
+    {
+      "url": "https://docs.github.com/en/copilot/reference/copilot-usage-metrics/repository-insights-metrics",
+      "changeType": "page_added",
+      "category": "reference",
+      "title": "Repository insights metrics - GitHub Docs"
+    },
+    {
+      "url": "https://docs.github.com/en/copilot/reference/enterprise-administrators/enterprise-managed-settings",
+      "changeType": "page_changed",
+      "category": "reference",
+      "title": "Enterprise managed settings - GitHub Docs"
+    },
+    {
+      "url": "https://docs.github.com/en/copilot/reference/hooks-reference",
+      "changeType": "page_changed",
+      "category": "reference",
+      "title": "GitHub Copilot hooks reference - GitHub Docs"
+    },
+    {
+      "url": "https://docs.github.com/en/copilot/tutorials/copilot-cookbook/refactor-code/fix-database-deadlocks",
+      "changeType": "page_removed",
+      "category": "tutorial",
+      "title": "Fixing database deadlocks or data integrity issues - GitHub Docs"
+    },
+    {
+      "url": "https://docs.github.com/en/copilot/tutorials/copilot-cookbook/refactor-code/handle-cross-cutting",
+      "changeType": "page_removed",
+      "category": "tutorial",
+      "title": "Handling cross-cutting concerns - GitHub Docs"
+    },
+    {
+      "url": "https://docs.github.com/en/copilot/tutorials/copilot-cookbook/refactor-code/refactor-data-access-layers",
+      "changeType": "page_removed",
+      "category": "tutorial",
+      "title": "Refactoring data access layers - GitHub Docs"
+    },
+    {
+      "url": "https://docs.github.com/en/copilot/tutorials/copilot-cookbook/refactor-code/refactor-design-patterns",
+      "changeType": "page_removed",
+      "category": "tutorial",
+      "title": "Refactoring to implement a design pattern - GitHub Docs"
+    },
+    {
+      "url": "https://docs.github.com/en/copilot/tutorials/copilot-cookbook/refactor-code/refactor-for-optimization",
+      "changeType": "page_removed",
+      "category": "tutorial",
+      "title": "Refactoring for performance optimization - GitHub Docs"
+    },
+    {
+      "url": "https://docs.github.com/en/copilot/tutorials/copilot-cookbook/refactor-code/simplify-inheritance-hierarchies",
+      "changeType": "page_removed",
+      "category": "tutorial",
+      "title": "Simplifying complex inheritance hierarchies - GitHub Docs"
+    },
+    {
+      "url": "https://docs.github.com/en/copilot/tutorials/copilot-cookbook/refactor-code/translate-code",
+      "changeType": "page_removed",
+      "category": "tutorial",
+      "title": "Translating code to a different programming language - GitHub Docs"
+    }
+  ]
+}
