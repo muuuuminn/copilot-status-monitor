@@ -1,0 +1,90 @@
+{
+  "generatedAt": "2026-12-14T19:00:44.476Z",
+  "featureChanges": [],
+  "pageChanges": [
+    {
+      "url": "https://docs.github.com/en/copilot/concepts/agent-capabilities/choosing-and-delegating-agent-work/agent-management",
+      "changeType": "page_changed",
+      "category": "feature_detail",
+      "title": "Agent management - GitHub Docs"
+    },
+    {
+      "url": "https://docs.github.com/en/copilot/concepts/billing-and-usage/organizations-and-enterprises/seats-and-billing-cycles",
+      "changeType": "page_changed",
+      "category": "feature_detail",
+      "title": "GitHub Copilot seats and billing cycles for organizations and enterprises - GitHub Docs"
+    },
+    {
+      "url": "https://docs.github.com/en/copilot/concepts/prompting-and-context/programmatic-tool-calling",
+      "changeType": "page_added",
+      "category": "feature_detail",
+      "title": "Programmatic tool calling for GitHub Copilot - GitHub Docs"
+    },
+    {
+      "url": "https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-organization/configure-plugins-for-organization-teams",
+      "changeType": "page_added",
+      "category": "howto",
+      "title": "Configuring plugins for organization teams - GitHub Docs"
+    },
+    {
+      "url": "https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/plugins-finding-installing",
+      "changeType": "page_changed",
+      "category": "howto",
+      "title": "Finding and installing plugins for GitHub Copilot CLI - GitHub Docs"
+    },
+    {
+      "url": "https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/troubleshoot-copilot-cli-auth",
+      "changeType": "page_changed",
+      "category": "howto",
+      "title": "Troubleshooting GitHub Copilot CLI authentication - GitHub Docs"
+    },
+    {
+      "url": "https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/use-copilot-agents/use-custom-agents",
+      "changeType": "page_changed",
+      "category": "howto",
+      "title": "Using custom agents in your IDE - GitHub Docs"
+    },
+    {
+      "url": "https://docs.github.com/en/copilot/how-tos/copilot-on-github/chat-with-copilot/chat-in-github",
+      "changeType": "page_changed",
+      "category": "howto",
+      "title": "Asking GitHub Copilot questions in GitHub - GitHub Docs"
+    },
+    {
+      "url": "https://docs.github.com/en/copilot/how-tos/github-copilot-app",
+      "changeType": "page_changed",
+      "category": "howto",
+      "title": "GitHub Copilot app - GitHub Docs"
+    },
+    {
+      "url": "https://docs.github.com/en/copilot/how-tos/github-copilot-app/working-with-office-files",
+      "changeType": "page_added",
+      "category": "howto",
+      "title": "Creating and editing Office files in the GitHub Copilot app - GitHub Docs"
+    },
+    {
+      "url": "https://docs.github.com/en/copilot/tutorials/copilot-cookbook",
+      "changeType": "page_changed",
+      "category": "tutorial",
+      "title": "GitHub Copilot Cookbook - GitHub Docs"
+    },
+    {
+      "url": "https://docs.github.com/en/copilot/tutorials/copilot-cookbook/debug-errors/debug-invalid-json",
+      "changeType": "page_removed",
+      "category": "tutorial",
+      "title": "Debugging invalid JSON - GitHub Docs"
+    },
+    {
+      "url": "https://docs.github.com/en/copilot/tutorials/copilot-cookbook/debug-errors/diagnose-ci-test-failures",
+      "changeType": "page_removed",
+      "category": "tutorial",
+      "title": "Diagnosing CI test failures - GitHub Docs"
+    },
+    {
+      "url": "https://docs.github.com/en/copilot/tutorials/copilot-cookbook/debug-errors/handle-api-rate-limits",
+      "changeType": "page_removed",
+      "category": "tutorial",
+      "title": "Handling API rate limits - GitHub Docs"
+    }
+  ]
+}
